@@ -4,6 +4,9 @@
 
 # 🦅 Open Textile Intelligence: The Elite Command Center
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Version](https://img.shields.io/badge/version-2.0.0-blue?style=for-the-badge)
 ![Tech](https://img.shields.io/badge/tech-AI%20%7C%20IoT%20%7C%20Cloud-blueviolet?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-orange?style=for-the-badge)
